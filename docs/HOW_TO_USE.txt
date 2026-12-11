@@ -1,0 +1,4 @@
+MantOS DupSort - How to Use
+
+1. Choose Source Folder and Target Folder.
+2. Click Move Duplicates to move duplicate photos safely.
